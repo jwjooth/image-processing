@@ -1,0 +1,78 @@
+# ============================================================================
+# Image Processing Suite - Requirements
+# Complete Image Enhancement & Transformation Application
+# ============================================================================
+
+# Core Web Framework
+streamlit>=1.35.0                    # Interactive web app framework
+streamlit-option-menu>=0.3.12        # Enhanced menu component (optional)
+
+# Image Processing & Computer Vision
+opencv-python>=4.10.0                # OpenCV for image processing
+opencv-contrib-python>=4.10.0        # OpenCV contrib modules (optional)
+numpy>=1.26.0                        # Numerical computing
+Pillow>=10.3.0                       # Python Image Library
+
+# Visualization & Analytics
+matplotlib>=3.9.0                    # Plotting library
+seaborn>=0.13.0                      # Statistical visualization (optional)
+scikit-image>=0.24.0                 # Advanced image processing
+scipy>=1.13.0                        # Scientific computing
+
+# Data Processing (optional but useful)
+pandas>=2.0.0                        # Data manipulation
+
+# Performance & Optimization (optional)
+numba>=0.59.0                        # JIT compilation for performance
+
+# ============================================================================
+# INSTALLATION INSTRUCTIONS:
+# ============================================================================
+# 1. Create virtual environment:
+#    python -m venv venv
+#    (Windows) venv\Scripts\activate
+#    (Linux/Mac) source venv/bin/activate
+#
+# 2. Upgrade pip:
+#    pip install --upgrade pip
+#
+# 3. Install all dependencies:
+#    pip install -r requirements.txt
+#
+# 4. Verify installation:
+#    python -c "import cv2; import numpy; import streamlit; print('OK')"
+#
+# 5. Run application:
+#    streamlit run app.py
+#
+# ============================================================================
+# PACKAGE DESCRIPTIONS:
+# ============================================================================
+# 
+# CORE PACKAGES:
+# - streamlit: Interactive data web apps with minimal code
+# - opencv-python: Computer vision library (Hough Transform, CLAHE, warping)
+# - numpy: Fundamental package for array computing
+# - Pillow: Image processing and I/O operations
+#
+# VISUALIZATION:
+# - matplotlib: Create static, animated, and interactive visualizations
+# - scikit-image: Advanced image processing algorithms
+# - scipy: Scientific computing functions
+#
+# OPTIONAL ENHANCEMENTS:
+# - streamlit-option-menu: Better UI menu component
+# - opencv-contrib-python: Additional OpenCV modules
+# - seaborn: High-level statistical visualization
+# - pandas: Data structures and manipulation tools
+# - numba: High-performance numerical computing
+#
+# ============================================================================
+# SYSTEM REQUIREMENTS:
+# ============================================================================
+# - Python 3.8 or higher
+# - RAM: Minimum 2GB (recommended 4GB+)
+# - Storage: Minimum 500MB
+# - OS: Windows, Linux, or macOS
+#
+# ============================================================================
